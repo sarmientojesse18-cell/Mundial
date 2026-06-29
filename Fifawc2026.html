@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mundial 2026 - Bracket Oficial de 32 Equipos</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+        .team-slot { transition: all 0.2s ease; cursor: pointer; }
+        .team-slot:hover:not(.empty) { transform: scale(1.02); filter: brightness(1.2); }
+        .empty { cursor: default; }
+    </style>
+</head>
+<body class="bg-slate-900 text-white font-sans min-h-screen flex flex-col justify-between">
+
+    <header class="text-center py-5 bg-slate-800 border-b border-slate-700 shadow-md px-4">
+        <h1 class="text-2xl md:text-3xl font-extrabold tracking-wider text-amber-400">🏆 ROAD TO THE FINAL - MUNDIAL 2026</h1>
+        <p class="text-xs md:text-sm text-slate-400 mt-1">Fase Eliminatoria Completa (32 Equipos) • Toca una selección para avanzar</p>
+    </header>
+
+    <main class="flex-grow flex items-center justify-center p-4 overflow-x-auto w-full">
+        <div class="flex items-center justify-center gap-4 min-w-[1450px] max-w-[1850px] mx-auto w-full text-[11px]">
+            
+            <div class="flex flex-col gap-2 w-48">
+                <h4 class="text-center text-slate-400 font-bold uppercase tracking-wider text-[9px] mb-1">Round of 32 </h4>
+                
+                <div class="bg-slate-800 p-1 rounded border border-slate-700 flex flex-col gap-0.5 shadow">
+                    <div id="r32-1" onclick="avanzar('r32-1', 'r16-1')" class="team-slot bg-slate-700 p-1 rounded flex justify-between"><span>🇩🇪 Germany</span></div>
+                    <div id="r32-2" onclick="avanzar('r32-2', 'r16-1')" class="team-slot bg-slate-700 p-1 rounded flex justify-between"><span>🇵🇾 Paraguay</span></div>
+                </div>
+                <div class="bg-slate-800 p-1 rounded border border-slate-700 flex flex-col gap-0.5 shadow">
+                    <div id="r32-3" onclick="avanzar('r32-3', 'r16-2')" class="team-slot bg-slate-700 p-1 rounded flex justify-between"><span>🇫🇷 France</span></div>
+                    <div id="r32-4" onclick="avanzar('r32-4', 'r16-2')" class="team-slot bg-slate-700 p-1 rounded flex justify-between"><span>🇸🇪 Sweden</span></div>
+                </div>
+                <div class="bg-slate-800 p-1 rounded border border-slate-700 flex flex-col gap-0.5 shadow">
+                    <div id="r32-5" onclick="avanzar('r32-5', 'r16-3')" class="team-slot bg-slate-700 p-1 rounded flex justify-between"><span>🇿🇦 South Africa</span></div>
+                    <div id="r32-6" onclick="avanzar('r32-6', 'r16-3')" class="team-slot bg-slate-700 p-1 rounded flex justify-between"><span>🇨🇦 Canada</span></div>
+                </div>
+                <div class="bg-slate-800 p-1 rounded border border-slate-700 flex flex-col gap-0.5 shadow">
+                    <div id="r32-7" onclick="avanzar('r32-7', 'r16-4')" class="team-slot bg-slate-700 p-1 rounded flex justify-between"><span>🇳🇱 Netherlands</span></div>
+                    <div id="r32-8" onclick="avanzar('r32-8', 'r16-4')" class="team-slot bg-slate-700 p-1 rounded flex justify-between"><span>🇲🇦 Morocco</span></div>
+                </div>
+                <div class="bg-slate-800 p-1 rounded border border-slate-700 flex flex-col gap-0.5 shadow">
+                    <div id="r32-9" onclick="avanzar('r32-9', 'r16-5')" class="team-slot bg-slate-700 p-1 rounded flex justify-between"><span>🇵🇹 Portugal</span></div>
+                    <div id="r32-10" onclick="avanzar('r32-10', 'r16-5')" class="team-slot bg-slate-700 p-1 rounded flex justify-between"><span>🇭🇷 Croatia</span></div>
+                </div>
+                <div class="bg-slate-800 p-1 rounded border border-slate-700 flex flex-col gap-0.5 shadow">
+                    <div id="r32-11" onclick="avanzar('r32-11', 'r16-6')" class="team-slot bg-slate-700 p-1 rounded flex justify-between"><span>🇪🇸 Spain</span></div>
+                    <div id="r32-12" onclick="avanzar('r32-12', 'r16-6')" class="team-slot bg-slate-700 p-1 rounded flex justify-between"><span>🇦🇹 Austria</span></div>
+                </div>
+                <div class="bg-slate-800 p-1 rounded border border-slate-700 flex flex-col gap-0.5 shadow">
+                    <div id="r32-13" onclick="avanzar('r32-13', 'r16-7')" class="team-slot bg-slate-700 p-1 rounded flex justify-between"><span>🇺🇸 USA</span></div>
+                    <div id="r32-14" onclick="avanzar('r32-14', 'r16-7')" class="team-slot bg-slate-700 p-1 rounded flex justify-between"><span>🇧🇦 Bosnia</span></div>
+                </div>
+                <div class="bg-slate-800 p-1 rounded border border-slate-700 flex flex-col gap-0.5 shadow">
+                    <div id="r32-15" onclick="avanzar('r32-15', 'r16-8')" class="team-slot bg-slate-700 p-1 rounded flex justify-between"><span>🇧🇪 Belgium</span></div>
+                    <div id="r32-16" onclick="avanzar('r32-16', 'r16-8')" class="team-slot bg-slate-700 p-1 rounded flex justify-between"><span>🇸🇳 Senegal</span></div>
+                </div>
+            </div>
+
+            <div class="flex flex-col gap-12 w-44">
+                <h4 class="text-center text-slate-400 font-bold uppercase tracking-wider text-[9px]">Round of 16 </h4>
+                <div class="bg-slate-800 p-1 rounded border border-slate-700 flex flex-col gap-0.5 shadow">
+                    <div id="r16-1" onclick="avanzar('r16-1', 'q-1')" class="team-slot empty bg-slate-900 border border-dashed border-slate-600 p-1 rounded text-slate-500 italic h-7 flex items-center justify-center">Por definir</div>
+                    <div id="r16-2" onclick="avanzar('r16-2', 'q-1')" class="team-slot empty bg-slate-900 border border-dashed border-slate-600 p-1 rounded text-slate-500 italic h-7 flex items-center justify-center">Por definir</div>
+                </div>
+                <div class="bg-slate-800 p-1 rounded border border-slate-700 flex flex-col gap-0.5 shadow">
+                    <div id="r16-3" onclick="avanzar('r16-3', 'q-2')" class="team-slot empty bg-slate-900 border border-dashed border-slate-600 p-1 rounded text-slate-500 italic h-7 flex items-center justify-center">Por definir</div>
+                    <div id="r16-4" onclick="avanzar('r16-4', 'q-2')" class="team-slot empty bg-slate-900 border border-dashed border-slate-600 p-1 rounded text-slate-500 italic h-7 flex items-center justify-center">Por definir</div>
+                </div>
+                <div class="bg-slate-800 p-1 rounded border border-slate-700 flex flex-col gap-0.5 shadow">
+                    <div id="r16-5" onclick="avanzar('r16-5', 'q-3')" class="team-slot empty bg-slate-900 border border-dashed border-slate-600 p-1 rounded text-slate-500 italic h-7 flex items-center justify-center">Por definir</div>
+                    <div id="r16-6" onclick="avanzar('r16-6', 'q-3')" class="team-slot empty bg-slate-900 border border-dashed border-slate-600 p-1 rounded text-slate-500 italic h-7 flex items-center justify-center">Por definir</div>
+                </div>
+                <div class="bg-slate-800 p-1 rounded border border-slate-700 flex flex-col gap-0.5 shadow">
+                    <div id="r16-7" onclick="avanzar('r16-7', 'q-4')" class="team-slot empty bg-slate-900 border border-dashed border-slate-600 p-1 rounded text-slate-500 italic h-7 flex items-center justify-center">Por definir</div>
+                    <div id="r16-8" onclick="avanzar('r16-8', 'q-4')" class="team-slot empty bg-slate-900 border border-dashed border-slate-600 p-1 rounded text-slate-500 italic h-7 flex items-center justify-center">Por definir</div>
+                </div>
+            </div>
+
+            <div class="flex flex-col gap-32 w-44">
+                <h4 class="text-center text-slate-400 font-bold uppercase tracking-wider text-[9px]">Round of 8 </h4>
+                <div class="bg-slate-800 p-1 rounded border border-slate-700 flex flex-col gap-0.5 shadow">
+                    <div id="q-1" onclick="avanzar('q-1', 'sf-1')" class="team-slot empty bg-slate-900 border border-dashed border-slate-600 p-1 rounded text-slate-500 italic h-7 flex items-center justify-center">Por definir</div>
+                    <div id="q-2" onclick="avanzar('q-2', 'sf-1')" class="team-slot empty bg-slate-900 border border-dashed border-slate-600 p-1 rounded text-slate-500 italic h-7 flex items-center justify-center">Por definir</div>
+                </div>
+                <div class="bg-slate-800 p-1 rounded border border-slate-700 flex flex-col gap-0.5 shadow">
+                    <div id="q-3" onclick="avanzar('q-3', 'sf-2')" class="team-slot empty bg-slate-900 border border-dashed border-slate-600 p-1 rounded text-slate-500 italic h-7 flex items-center justify-center">Por definir</div>
+                    <div id="q-4" onclick="avanzar('q-4', 'sf-2')" class="team-slot empty bg-slate-900 border border-dashed border-slate-600 p-1 rounded text-slate-500 italic h-7 flex items-center justify-center">Por definir</div>
+                </div>
+            </div>	
+
+            <div class="flex flex-col justify-center gap-4 w-44">
+                <h4 class="text-center text-slate-400 font-bold uppercase tracking-wider text-[9px]">Semifinal </h4>
+                <div class="bg-slate-800 p-1 rounded border border-slate-700 shadow-xl flex flex-col gap-0.5">
+                    <div id="sf-1" onclick="avanzar('sf-1', 'final-1')" class="team-slot empty bg-slate-900 border border-dashed border-slate-600 p-1 rounded text-slate-500 italic h-7 flex items-center justify-center">Por definir</div>
+                    <div id="sf-2" onclick="avanzar('sf-2', 'final-1')" class="team-slot empty bg-slate-900 border border-dashed border-slate-600 p-1 rounded text-slate-500 italic h-7 flex items-center justify-center">Por definir</div>
+                </div>
+            </div>
+
+        
+            <div class="flex flex-col items-center justify-center w-52 gap-4 px-2">
+                <div class="text-center bg-amber-500/10 border-2 border-amber-500/50 p-3 rounded-xl w-full shadow-2xl">
+                    <h3 class="text-amber-400 font-black tracking-widest uppercase text-xs mb-2">🏆 GRAN FINAL</h3>
+                    <div class="flex flex-col gap-1.5">
+                        <div id="final-1" onclick="definirCampeon('final-1')" class="team-slot empty bg-slate-900 border border-dashed border-slate-600 p-2 rounded text-slate-500 italic h-9 flex items-center justify-center">Ganador Izq</div>
+                        <div id="final-2" onclick="definirCampeon('final-2')" class="team-slot empty bg-slate-900 border border-dashed border-slate-600 p-2 rounded text-slate-500 italic h-9 flex items-center justify-center">Ganador Der</div>
+                    </div>
+                </div>
+
+                <div id="champion-box" class="hidden text-center w-full p-3 bg-gradient-to-r from-amber-600 to-yellow-500 rounded-lg shadow-xl animate-bounce">
+                    <p class="text-[10px] font-bold uppercase text-slate-950">🎉 ¡CAMPEÓN DEL MUNDO! 🎉</p>
+                    <h2 id="champion-name" class="text-xs font-black text-slate-950 mt-1"></h2>
+                </div>
+            </div>
+
+            <div class="flex flex-col justify-center gap-4 w-44">
+                <h4 class="text-center text-slate-400 font-bold uppercase tracking-wider text-[9px]">Semifinal </h4>
+                <div class="bg-slate-800 p-1 rounded border border-slate-700 shadow-xl flex flex-col gap-0.5">
+                    <div id="sf-3" onclick="avanzar('sf-3', 'final-2')" class="team-slot empty bg-slate-900 border border-dashed border-slate-600 p-1 rounded text-slate-500 italic h-7 flex items-center justify-center">Por definir</div>
+                    <div id="sf-4" onclick="avanzar('sf-4', 'final-2')" class="team-slot empty bg-slate-900 border border-dashed border-slate-600 p-1 rounded text-slate-500 italic h-7 flex items-center justify-center">Por definir</div>
+                </div>
+            </div>
+
+            <div class="flex flex-col gap-32 w-44">
+                <h4 class="text-center text-slate-400 font-bold uppercase tracking-wider text-[9px]">Round of 8 </h4>
+                <div class="bg-slate-800 p-1 rounded border border-slate-700 flex flex-col gap-0.5 shadow">
+                    <div id="q-5" onclick="avanzar('q-5', 'sf-3')" class="team-slot empty bg-slate-900 border border-dashed border-slate-600 p-1 rounded text-slate-500 italic h-7 flex items-center justify-center">Por definir</div>
+                    <div id="q-6" onclick="avanzar('q-6', 'sf-3')" class="team-slot empty bg-slate-900 border border-dashed border-slate-600 p-1 rounded text-slate-500 italic h-7 flex items-center justify-center">Por definir</div>
+                </div>
+                <div class="bg-slate-800 p-1 rounded border border-slate-700 flex flex-col gap-0.5 shadow">
+                    <div id="q-7" onclick="avanzar('q-7', 'sf-4')" class="team-slot empty bg-slate-900 border border-dashed border-slate-600 p-1 rounded text-slate-500 italic h-7 flex items-center justify-center">Por definir</div>
+                    <div id="q-8" onclick="avanzar('q-8', 'sf-4')" class="team-slot empty bg-slate-900 border border-dashed border-slate-600 p-1 rounded text-slate-500 italic h-7 flex items-center justify-center">Por definir</div>
+                </div>
+            </div>
+
+            <div class="flex flex-col gap-12 w-44">
+                <h4 class="text-center text-slate-400 font-bold uppercase tracking-wider text-[9px]">Round of 16 </h4>
+                <div class="bg-slate-800 p-1 rounded border border-slate-700 flex flex-col gap-0.5 shadow">
+                    <div id="r16-9" onclick="avanzar('r16-9', 'q-5')" class="team-slot empty bg-slate-900 border border-dashed border-slate-600 p-1 rounded text-slate-500 italic h-7 flex items-center justify-center">Por definir</div>
+                    <div id="r16-10" onclick="avanzar('r16-10', 'q-5')" class="team-slot empty bg-slate-900 border border-dashed border-slate-600 p-1 rounded text-slate-500 italic h-7 flex items-center justify-center">Por definir</div>
+                </div>
+                <div class="bg-slate-800 p-1 rounded border border-slate-700 flex flex-col gap-0.5 shadow">
+                    <div id="r16-11" onclick="avanzar('r16-11', 'q-6')" class="team-slot empty bg-slate-900 border border-dashed border-slate-600 p-1 rounded text-slate-500 italic h-7 flex items-center justify-center">Por definir</div>
+                    <div id="r16-12" onclick="avanzar('r16-12', 'q-6')" class="team-slot empty bg-slate-900 border border-dashed border-slate-600 p-1 rounded text-slate-500 italic h-7 flex items-center justify-center">Por definir</div>
+                </div>
+                <div class="bg-slate-800 p-1 rounded border border-slate-700 flex flex-col gap-0.5 shadow">
+                    <div id="r16-13" onclick="avanzar('r16-13', 'q-7')" class="team-slot empty bg-slate-900 border border-dashed border-slate-600 p-1 rounded text-slate-500 italic h-7 flex items-center justify-center">Por definir</div>
+                    <div id="r16-14" onclick="avanzar('r16-14', 'q-7')" class="team-slot empty bg-slate-900 border border-dashed border-slate-600 p-1 rounded text-slate-500 italic h-7 flex items-center justify-center">Por definir</div>
+                </div>
+                <div class="bg-slate-800 p-1 rounded border border-slate-700 flex flex-col gap-0.5 shadow">
+                    <div id="r16-15" onclick="avanzar('r16-15', 'q-8')" class="team-slot empty bg-slate-900 border border-dashed border-slate-600 p-1 rounded text-slate-500 italic h-7 flex items-center justify-center">Por definir</div>
+                    <div id="r16-16" onclick="avanzar('r16-16', 'q-8')" class="team-slot empty bg-slate-900 border border-dashed border-slate-600 p-1 rounded text-slate-500 italic h-7 flex items-center justify-center">Por definir</div>
+                </div>
+            </div>
+
+            <div class="flex flex-col gap-2 w-48">
+                <h4 class="text-center text-slate-400 font-bold uppercase tracking-wider text-[9px] mb-1">Round of 32 </h4>
+                
+                <div class="bg-slate-800 p-1 rounded border border-slate-700 flex flex-col gap-0.5 shadow">
+                    <div id="r32-17" onclick="avanzar('r32-17', 'r16-9')" class="team-slot bg-slate-700 p-1 rounded flex justify-between"><span>🇧🇷 Brasil</span></div>
+                    <div id="r32-18" onclick="avanzar('r32-18', 'r16-9')" class="team-slot bg-slate-700 p-1 rounded flex justify-between"><span>🇯🇵 Japan</span></div>
+                </div>
+                <div class="bg-slate-800 p-1 rounded border border-slate-700 flex flex-col gap-0.5 shadow">
+                    <div id="r32-19" onclick="avanzar('r32-19', 'r16-10')" class="team-slot bg-slate-700 p-1 rounded flex justify-between"><span>🇨🇮 Ivory Coast</span></div>
+                    <div id="r32-20" onclick="avanzar('r32-20', 'r16-10')" class="team-slot bg-slate-700 p-1 rounded flex justify-between"><span>🇳🇴 Norway</span></div>
+                </div>
+                <div class="bg-slate-800 p-1 rounded border border-slate-700 flex flex-col gap-0.5 shadow">
+                    <div id="r32-21" onclick="avanzar('r32-21', 'r16-11')" class="team-slot bg-slate-700 p-1 rounded flex justify-between"><span>🇲🇽 Mexico</span></div>
+                    <div id="r32-22" onclick="avanzar('r32-22', 'r16-11')" class="team-slot bg-slate-700 p-1 rounded flex justify-between"><span>🇪🇨 Ecuador</span></div>
+                </div>
+                <div class="bg-slate-800 p-1 rounded border border-slate-700 flex flex-col gap-0.5 shadow">
+                    <div id="r32-23" onclick="avanzar('r32-23', 'r16-12')" class="team-slot bg-slate-700 p-1 rounded flex justify-between"><span>🏴󠁧󠁢󠁥󠁮󠁧󠁿 England</span></div>
+                    <div id="r32-24" onclick="avanzar('r32-24', 'r16-12')" class="team-slot bg-slate-700 p-1 rounded flex justify-between"><span>🇨🇩 Congo DR</span></div>
+                </div>
+                <div class="bg-slate-800 p-1 rounded border border-slate-700 flex flex-col gap-0.5 shadow">
+                    <div id="r32-25" onclick="avanzar('r32-25', 'r16-13')" class="team-slot bg-slate-700 p-1 rounded flex justify-between"><span>🇦🇷 Argentina</span></div>
+                    <div id="r32-26" onclick="avanzar('r32-26', 'r16-13')" class="team-slot bg-slate-700 p-1 rounded flex justify-between"><span>🇨🇻 Cape Verde</span></div>
+                </div>
+                <div class="bg-slate-800 p-1 rounded border border-slate-700 flex flex-col gap-0.5 shadow">
+                    <div id="r32-27" onclick="avanzar('r32-27', 'r16-14')" class="team-slot bg-slate-700 p-1 rounded flex justify-between"><span>🇦🇺 Australia</span></div>
+                    <div id="r32-28" onclick="avanzar('r32-28', 'r16-14')" class="team-slot bg-slate-700 p-1 rounded flex justify-between"><span>🇪🇬 Egypt</span></div>
+                </div>
+                <div class="bg-slate-800 p-1 rounded border border-slate-700 flex flex-col gap-0.5 shadow">
+                    <div id="r32-29" onclick="avanzar('r32-29', 'r16-15')" class="team-slot bg-slate-700 p-1 rounded flex justify-between"><span>🇨🇭 Switzerland</span></div>
+                    <div id="r32-30" onclick="avanzar('r32-30', 'r16-15')" class="team-slot bg-slate-700 p-1 rounded flex justify-between"><span>🇩🇿 Algeria</span></div>
+                </div>
+                <div class="bg-slate-800 p-1 rounded border border-slate-700 flex flex-col gap-0.5 shadow">
+                    <div id="r32-31" onclick="avanzar('r32-31', 'r16-16')" class="team-slot bg-slate-700 p-1 rounded flex justify-between"><span>🇨🇴 Colombia</span></div>
+                    <div id="r32-32" onclick="avanzar('r32-32', 'r16-16')" class="team-slot bg-slate-700 p-1 rounded flex justify-between"><span>🇬🇭 Ghana</span></div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="text-center py-4 bg-slate-800 border-t border-slate-700 flex justify-between items-center px-6">
+        <span class="text-[11px] text-slate-500">32 Equipos Completos • Sincronizado con el Bracket Oficial</span>
+        <button onclick="window.location.reload()" class="bg-amber-500 hover:bg-amber-600 text-slate-950 font-bold text-xs py-1.5 px-4 rounded transition">
+            Resetear Simulación
+        </button>
+    </footer>
+
+    <script>
+        function avanzar(origenId, destinoId) {
+            const origen = document.getElementById(origenId);
+            const destino = document.getElementById(destinoId);
+
+            if (origen.classList.contains('empty') || !origen.innerText.trim() || origen.innerText.includes("Por definir")) return;
+
+            destino.innerHTML = origen.innerHTML;
+            destino.className = "team-slot bg-slate-700 p-1 rounded flex justify-between items-center";
+            
+            document.getElementById('champion-box').classList.add('hidden');
+        }
+
+        function definirCampeon(finalistId) {
+            const finalista = document.getElementById(finalistId);
+            if (finalista.classList.contains('empty') || finalista.innerText.includes("Ganador")) return;
+
+            const championBox = document.getElementById('champion-box');
+            const championName = document.getElementById('champion-name');
+
+            championName.innerHTML = finalista.innerHTML;
+            championBox.classList.remove('hidden');
+        }
+    </script>
+</body>
+</html>
